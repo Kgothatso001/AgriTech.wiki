@@ -1,7 +1,7 @@
 # Table of content
 - [Background to AI Solutions](Background)
 - [Problem Definition](Problem-Definition)
-- [Benefits our Ai solution}(Benefits our Ai solution)
+- [Benefits our Ai solution](Benefits our Ai solution)
 - [Main Objective](Main-Objective)
 - [Business Success Criteria](Business Success Criteria)
 - [Requirements for the AI-Powered Drone Solution](Requirements for the AI-Powered Drone Solution)
@@ -11,5 +11,5 @@
 - [Machine Learning Approach](Machine-Learning-Approach)
 - [Time series analysis of data](Time series analysis of data)
 - [Solution Techniques](Solution Techniques)
-- [Code Example}(code Example)
+- [Code Example](code Example)
 - [Conclusion](Conclusion)
